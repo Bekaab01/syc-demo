@@ -1,0 +1,348 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #F5F5F5;
+      color: #1E1E2F;
+    }
+
+    header {
+      background-color: #FFFFFF;
+      padding: 1.5rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    }
+
+  
+
+    header .menu-icon {
+      padding: 0.5rem;
+       display: none;
+       font-size: 1.5rem;
+       cursor: pointer;
+    }
+
+    .menu-icon i {
+        display: inline-block;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: #007BFF;
+    }
+
+    .logo img {
+        background: rgba(0, 0, 0, 0);
+      height: 45px;
+      margin-right: 10px;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 0;
+    }
+.nav-links {
+  display: flex;
+}
+    nav a {
+        padding: 0 0.7rem;
+      text-decoration: none;
+      color: #1E1E2F;
+      font-weight: 500;
+      transition: all 0.1s ease-out;
+      display: inline-block;
+    }
+
+    nav a:hover {
+        border-bottom: 2px solid #007BFF;
+        cursor: pointer;
+    }
+    nav a:active {
+        border-bottom: 3px solid #007BFF;
+        cursor: default;
+    }
+
+    nav .account-icon {
+      display: flex;
+      margin-left: 0.5rem;
+      padding: 0.5rem;
+
+    }
+
+    .hero {
+      padding: 4rem 2rem;
+      background-color: #007BFF;
+      color: #FFFFFF;
+      text-align: center;
+    }
+
+  
+
+    .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+
+    .track-form input {
+      padding: 0.8rem;
+      width: 300px;
+      max-width: 80%;
+      border: none;
+      border-radius: 5px;
+      margin-right: 1rem;
+    }
+
+    .track-form button {
+      padding: 0.8rem 1.5rem;
+      background-color: #1E1E2F;
+      color: #FFFFFF;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition-duration: 0.1s;
+      transition-timing-function: ease-out;
+      transition-delay: 0s;
+    }
+
+    .track-form button:hover {
+        color: #1E1E2F;
+        background-color: #FFFFFF;
+    }
+
+    .track-form button:active {
+        background-color: #1E1E2F;
+        color: FFFFFF;
+    }
+
+    .services {
+      padding: 4rem 2rem;
+      background-color: #FFFFFF;
+      display: grid;
+      gap: 2rem;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+
+    .service {
+      padding: 2rem;
+      background-color: #F5F5F5;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+      text-align: center;
+      
+      transition-duration: 0.1s;
+      transition-timing-function: ease-out;
+      transition-delay: 0s;
+    }
+
+    .service h3 {
+      margin-bottom: 1rem;
+      color: #007BFF;
+    }
+
+    .service:hover {
+        transform :scale(1.1, 1.1);
+    }
+    .service:not(:hover) {
+        filter: blur  (10px);
+        transform: scale(0.9, 0.9);
+    }
+
+    .cta {
+      padding: 3rem 2rem;
+      text-align: center;
+      background-color: #1E1E2F;
+      color: #FFFFFF;
+    }
+
+    .cta button {
+      margin-top: 1.5rem;
+      padding: 0.8rem 2rem;
+      background-color: #007BFF;
+      border: none;
+      border-radius: 5px;
+      color: white;
+      cursor: pointer;
+      transition-duration: 0.1s;
+      transition-timing-function: ease-out;
+      transition-delay: 0s;
+    }
+
+    .cta button:hover {
+        background-color: #FFFFFF;
+        color: #007BFF;
+    }
+    
+    .cta button:active {
+        background-color: #007BFF;
+        color: #FFFFFF
+    }
+
+    .contact-section {
+      background-color: #FFFFFF;
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+
+    .contact-section h2 {
+      margin-bottom: 1.5rem;
+      color: #007BFF;
+    }
+
+    .contact-section p {
+      margin: 0.5rem 0;
+    }
+
+    .social-icons {
+      margin-top: 1rem;
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+    }
+
+    .social-icons a {
+      text-decoration: none;
+      color: #1E1E2F;
+      font-size: 1.5rem;
+      transition-duration: 0.1s;
+      transition-timing-function: ease-out;
+      transition-delay: 0s;
+    }
+
+    .social-icons a:hover {
+      font-size: 1.7rem;
+      color: #007BFF;
+    }
+
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 10;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      overflow: auto;
+      background-color: rgba(0,0,0,0.4);
+    }
+
+    .modal-content {
+      background-color: #fff;
+      margin: 10% auto;
+      padding: 2rem;
+      border-radius: 10px;
+      width: 90%;
+      max-width: 400px;
+      text-align: left;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .modal-content h3 {
+      color: #007BFF;
+      margin-bottom: 1rem;
+    }
+
+    .modal-content input,
+    .modal-content textarea {
+      width: 100%;
+      padding: 0.8rem;
+      margin: 0.5rem 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    .modal-content button {
+      background-color: #007BFF;
+      color: #fff;
+      border: none;
+      padding: 0.8rem 1.2rem;
+      margin-top: 1rem;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .close {
+      float: right;
+      font-size: 1.5rem;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    @media (max-width: 1000px) {
+      header {
+        padding: 0.4rem;
+      }
+      .logo span {
+        font-size: 1.2rem;
+      }
+
+      header .menu-icon {
+        display: block;
+      }
+      header a:not(.account-icon) {
+        display: none;
+      }
+      nav{ 
+        align-items: center;
+      }
+     
+     
+      .account-icon {
+      display: flex !important;
+    margin-left: auto;
+    padding: 0.5rem;
+    font-size: 1.5rem;
+    z-index: 101;
+  }
+  
+  .hero h1 {
+    font-size: 2rem;
+  }
+  
+  .hero p {
+    font-size: 1rem;
+  }
+  
+  .track-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .track-form input {
+    margin-right: 0;
+    margin-bottom: 1rem;
+    width: 100%;
+  }
+    }
+
+    @media (max-width: 510px) {
+      .cta h2 { font-size: 1.5rem; }
+      .cta p { font-size: 0.9rem; }
+      .cta button { padding: 0.6rem 1.5rem; }
+    }
+
+    @media (max-width: 400px) {
+      .contact-section h2,
+      .contact-section p,
+      footer { font-size: 0.85rem; }
+    }
+
+    footer {
+      padding: 1rem;
+      text-align: center;
+      background-color: #F5F5F5;
+      font-size: 0.9rem;
+    }
